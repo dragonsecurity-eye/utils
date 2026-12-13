@@ -1,6 +1,6 @@
 module eye.dragonsecurity.io/utils
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/danieljoos/wincred v1.2.3
